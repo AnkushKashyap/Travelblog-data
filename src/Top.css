@@ -1,0 +1,15 @@
+#top {
+    background-color: rgb(255, 78, 78);
+    color: white;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    display: flex;    
+    justify-content: center;
+    max-height: 30vh;
+    border-radius: 10px;
+}
+
+#globe {
+    width: 25px;
+    height: 25px;
+    padding: 17px;
+}
